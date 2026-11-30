@@ -56,7 +56,7 @@ This ensures that money is never created or destroyed accidentally. If a bug cau
 
 ### 🔗 Ready to build your wallet?
 
-[![Get Manual](https://img.shields.io/badge/💸_GET_MANUAL-00B4DB?style=for-the-badge&logoColor=white)](https://share.google/a6NEJecrl9srONRfF)
+[![Get Manual](https://img.shields.io/badge/💸_GET_MANUAL-00B4DB?style=for-the-badge&logoColor=white)](https://share.google/wmRCReGi5af4e89xo)
 
 </div>
 
@@ -77,7 +77,7 @@ This ensures that money is never created or destroyed accidentally. If a bug cau
 
 ### ⚙️ Need a detailed configuration guide?
 
-[![Setup Guide](https://img.shields.io/badge/📖_VIEW_SETUP_GUIDE-0083B0?style=for-the-badge&logoColor=white)](https://share.google/a6NEJecrl9srONRfF)
+[![Setup Guide](https://img.shields.io/badge/📖_VIEW_SETUP_GUIDE-0083B0?style=for-the-badge&logoColor=white)](https://share.google/wmRCReGi5af4e89xo)
 
 </div>
 
@@ -130,7 +130,7 @@ Please read our `CONTRIBUTING.md` for detailed coding standards and security gui
 
 ### 🚀 Start building your wallet today
 
-[![Get Started](https://img.shields.io/badge/🚀_GET_STARTED_GUIDE-00E676?style=for-the-badge&logoColor=black)](https://share.google/a6NEJecrl9srONRfF)
+[![Get Started](https://img.shields.io/badge/🚀_GET_STARTED_GUIDE-00E676?style=for-the-badge&logoColor=black)](https://share.google/wmRCReGi5af4e89xo)
 
 <sub>Crafted with precision and ❤️ by the E-Wallet Money Transfer community</sub>
 
